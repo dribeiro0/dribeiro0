@@ -1,44 +1,29 @@
-## Hi, I'm David
+<p><a href="mailto:ribeiro8@bu.edu"><picture><source media="(max-width: 600px)" srcset="assets/01-header-m.svg"><img src="assets/01-header.svg" width="100%" align="top" alt="David Ribeiro. Computer Science at Boston University, class of 2030. Systems, networks and security. 4 hackathons, 4 wins. Seeking Summer 2027 IT and security internships."></picture></a><a href="https://github.com/Hound-Around/Hound-Around"><picture><source media="(max-width: 600px)" srcset="assets/02-hound-around-m.svg"><img src="assets/02-hound-around.svg" width="100%" align="top" alt="Hound Around. Photograph a hallway, find where you are, get routed to your room. Won: DS+X · BU Libraries prize. My part: ML and data."></picture></a><a href="https://github.com/dribeiro0/FlashBan"><picture><source media="(max-width: 600px)" srcset="assets/03-flashban-m.svg"><img src="assets/03-flashban.svg" width="100%" align="top" alt="FlashBan. A Chrome extension that makes flashing content safe. Won: Hackcessability · Accessibility in Technology. My part: detector and test harness."></picture></a><a href="https://github.com/BU-Hackathonz/Artemis"><picture><source media="(max-width: 600px)" srcset="assets/04-artemis-m.svg"><img src="assets/04-artemis.svg" width="100%" align="top" alt="Artemis. Voice-first coding for blind developers. Won: HackUMass XIV · Best Accessibility Hack. My part: agent loop and security gate."></picture></a><a href="https://github.com/BU-Hackathonz/TapIn"><picture><source media="(max-width: 600px)" srcset="assets/05-tap-in-m.svg"><img src="assets/05-tap-in.svg" width="100%" align="top" alt="Tap In. NFC badges that connect the people in a room. Won: BostonHacks · MLH Best Use of Tiger Data. My part: team lead, server and data."></picture></a><a href="https://github.com/dribeiro0?tab=repositories"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/06-graph-still-m.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/06-graph-still.svg"><source media="(max-width: 600px)" srcset="assets/06-graph-m.svg"><img src="assets/06-graph.svg" width="100%" align="top" alt="Graph of my projects and the skills they share: Hound Around with ML, Python, JavaScript, accessibility; FlashBan with JavaScript, accessibility, security; Artemis with Python, accessibility, security; Tap In with Python, JavaScript, hardware; honeypot with Python, AWS, security; Chromebooks with hardware, C++; Hey Sam with JavaScript; Vertigo with Unity · C#."></picture></a><a href="https://github.com/dribeiro0/honeypot"><picture><source media="(max-width: 600px)" srcset="assets/07-honeypot-m.svg"><img src="assets/07-honeypot.svg" width="100%" align="top" alt="Honeypot: do attackers treat an exposed AI server differently from SSH? 7,878 SSH connections and 4,819 AI requests as of November 19, 2026."></picture></a><a href="https://github.com/dribeiro0/chromebook-enrollment"><picture><source media="(max-width: 600px)" srcset="assets/08-chromebooks-m.svg"><img src="assets/08-chromebooks.svg" width="100%" align="top" alt="Chromebook enrollment. 300+ devices in two days, about 70% less time per device."></picture></a><a href="https://github.com/dribeiro0/H4I-HeySam-Buildathon"><picture><source media="(max-width: 600px)" srcset="assets/09-hey-sam-m.svg"><img src="assets/09-hey-sam.svg" width="100%" align="top" alt="Hey Sam dashboard. A concept that ties ad spend to volunteer capacity."></picture></a><a href="https://github.com/dribeiro0/pi-game"><picture><source media="(max-width: 600px)" srcset="assets/10-vertigo-m.svg"><img src="assets/10-vertigo.svg" width="100%" align="top" alt="Vertigo. A multiplayer tag game with grappling movement."></picture></a><a href="https://github.com/dribeiro0/certifications"><picture><source media="(max-width: 600px)" srcset="assets/11-toolbox-m.svg"><img src="assets/11-toolbox.svg" width="100%" align="top" alt="Toolbox: Python, JavaScript, C++, C#, FastAPI, PyTorch, PostgreSQL, Docker, AWS, Linux, Arduino, Unity. Certifications: CompTIA Security+ and ITF+, Google Cybersecurity, ITS Cybersecurity, Networking, Device Configuration and Management, CCNA Introduction to Networks."></picture></a><a href="mailto:ribeiro8@bu.edu"><picture><source media="(max-width: 600px)" srcset="assets/12-now-m.svg"><img src="assets/12-now.svg" width="100%" align="top" alt="Now: working through the CCNA, analyzing the honeypot data, looking for a Summer 2027 internship."></picture></a></p>
 
-Computer science student at **Boston University**, class of 2030.
+<p align="center">
+<a href="https://devpost.com/ribeiro8">Devpost</a> ·
+<a href="https://www.credly.com/users/david-ribeiro1">Credly</a> ·
+<a href="mailto:ribeiro8@bu.edu">Email</a> ·
+<a href="https://www.hound-around.tech">Hound Around live</a> ·
+<a href="https://flashban.vercel.app">FlashBan live</a> ·
+<a href="https://heyartemis.boston">Artemis live</a> ·
+<a href="https://tapin.boston">Tap In live</a>
+</p>
 
-I came out of a technical high school, where I learned by taking things apart, fixing them, and working out why they broke. That's still how I build. I'm a systems person — I want to know how the pieces connect, where they fail, and what it takes to make them better.
+<details>
+<summary>Plain text version</summary>
 
-The goal is to build things that make a real difference to the people using them, technically and as a business. The repos below are where that's gone so far.
+- [David Ribeiro. Computer Science at Boston University, class of 2030. Systems, networks and security. 4 hackathons, 4 wins. Seeking Summer 2027 IT and security internships.](mailto:ribeiro8@bu.edu)
+- [Hound Around. Photograph a hallway, find where you are, get routed to your room. Won: DS+X · BU Libraries prize. My part: ML and data.](https://github.com/Hound-Around/Hound-Around)
+- [FlashBan. A Chrome extension that makes flashing content safe. Won: Hackcessability · Accessibility in Technology. My part: detector and test harness.](https://github.com/dribeiro0/FlashBan)
+- [Artemis. Voice-first coding for blind developers. Won: HackUMass XIV · Best Accessibility Hack. My part: agent loop and security gate.](https://github.com/BU-Hackathonz/Artemis)
+- [Tap In. NFC badges that connect the people in a room. Won: BostonHacks · MLH Best Use of Tiger Data. My part: team lead, server and data.](https://github.com/BU-Hackathonz/TapIn)
+- [Graph of my projects and the skills they share: Hound Around with ML, Python, JavaScript, accessibility; FlashBan with JavaScript, accessibility, security; Artemis with Python, accessibility, security; Tap In with Python, JavaScript, hardware; honeypot with Python, AWS, security; Chromebooks with hardware, C++; Hey Sam with JavaScript; Vertigo with Unity · C#.](https://github.com/dribeiro0?tab=repositories)
+- [Honeypot: do attackers treat an exposed AI server differently from SSH? 7,878 SSH connections and 4,819 AI requests as of November 19, 2026.](https://github.com/dribeiro0/honeypot)
+- [Chromebook enrollment. 300+ devices in two days, about 70% less time per device.](https://github.com/dribeiro0/chromebook-enrollment)
+- [Hey Sam dashboard. A concept that ties ad spend to volunteer capacity.](https://github.com/dribeiro0/H4I-HeySam-Buildathon)
+- [Vertigo. A multiplayer tag game with grappling movement.](https://github.com/dribeiro0/pi-game)
+- [Toolbox: Python, JavaScript, C++, C#, FastAPI, PyTorch, PostgreSQL, Docker, AWS, Linux, Arduino, Unity. Certifications: CompTIA Security+ and ITF+, Google Cybersecurity, ITS Cybersecurity, Networking, Device Configuration and Management, CCNA Introduction to Networks.](https://github.com/dribeiro0/certifications)
+- [Now: working through the CCNA, analyzing the honeypot data, looking for a Summer 2027 internship.](mailto:ribeiro8@bu.edu)
 
----
-
-### What I've built
-
-**[chromebook-enrollment](https://github.com/dribeiro0/chromebook-enrollment)** · C++ · Arduino
-An HID automation tool that enrolled **300+ Chromebooks in two days** and cut per-device setup time by roughly **70%**. Built for my school's IT department on a trimmed fork of Centipede — a manual process that didn't scale, replaced with one that did.
-
-**[H4I-HeySam-Buildathon](https://github.com/dribeiro0/H4I-HeySam-Buildathon)** · HTML · JavaScript
-A dashboard concept for **Hey Sam**, the peer-to-peer text support line run by Samaritans, built at the Samaritans × Hack4Impact BU Buildathon. Most marketing dashboards ask "did the campaign work?" This one asks "can we answer the next person who texts?" — ad spend is throttled against volunteer capacity, so growth can't outrun the people answering. Privacy is built into the data model: no message content, any group under 10 suppressed, nobody tracked from an ad to a conversation.
-
-**[pi-game](https://github.com/dribeiro0/pi-game)** · Unity · C#
-A solo Unity project carried across three versions, from 2D physics into 3D movement and multiplayer. The current build, Vertigo, focuses on grapple movement and tag.
-
-**[certifications](https://github.com/dribeiro0/certifications)**
-Verifiable IT and cybersecurity credentials, organized by domain.
-
----
-
-### Certifications
-
-CompTIA **Security+** · CompTIA ITF+ · Google Cybersecurity · ITS Cybersecurity · ITS Networking · ITS Device Configuration & Management · CCNA: Introduction to Networks
-
-[Verified on Credly →](https://www.credly.com/users/david-ribeiro1)
-
----
-
-### Right now
-
-- Working through the **Cisco CCNA**
-- Building with **Python**, **Linux**, networking tooling, and more
-- Blue Hills Regional CIS valedictorian
-- Open to **Summer 2027 IT and cybersecurity internships**
-
-I don't think anyone builds anything meaningful alone — always glad to talk to people who are building something.
-
-**ribeiro8@bu.edu**
+</details>
