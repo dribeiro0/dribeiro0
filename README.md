@@ -1,29 +1,134 @@
-<p><a href="mailto:ribeiro8@bu.edu"><picture><source media="(max-width: 600px)" srcset="assets/01-header-m.svg"><img src="assets/01-header.svg" width="100%" align="top" alt="David Ribeiro. Computer Science at Boston University, class of 2030. Systems, networks and security. 4 hackathons, 4 wins. Seeking Summer 2027 IT and security internships."></picture></a><a href="https://github.com/Hound-Around/Hound-Around"><picture><source media="(max-width: 600px)" srcset="assets/02-hound-around-m.svg"><img src="assets/02-hound-around.svg" width="100%" align="top" alt="Hound Around. Photograph a hallway, find where you are, get routed to your room. Won: DS+X · BU Libraries prize. My part: ML and data."></picture></a><a href="https://github.com/dribeiro0/FlashBan"><picture><source media="(max-width: 600px)" srcset="assets/03-flashban-m.svg"><img src="assets/03-flashban.svg" width="100%" align="top" alt="FlashBan. A Chrome extension that makes flashing content safe. Won: Hackcessability · Accessibility in Technology. My part: detector and test harness."></picture></a><a href="https://github.com/BU-Hackathonz/Artemis"><picture><source media="(max-width: 600px)" srcset="assets/04-artemis-m.svg"><img src="assets/04-artemis.svg" width="100%" align="top" alt="Artemis. Voice-first coding for blind developers. Won: HackUMass XIV · Best Accessibility Hack. My part: agent loop and security gate."></picture></a><a href="https://github.com/BU-Hackathonz/TapIn"><picture><source media="(max-width: 600px)" srcset="assets/05-tap-in-m.svg"><img src="assets/05-tap-in.svg" width="100%" align="top" alt="Tap In. NFC badges that connect the people in a room. Won: BostonHacks · MLH Best Use of Tiger Data. My part: team lead, server and data."></picture></a><a href="https://github.com/dribeiro0?tab=repositories"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/06-graph-still-m.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/06-graph-still.svg"><source media="(max-width: 600px)" srcset="assets/06-graph-m.svg"><img src="assets/06-graph.svg" width="100%" align="top" alt="Graph of my projects and the skills they share: Hound Around with ML, Python, JavaScript, accessibility; FlashBan with JavaScript, accessibility, security; Artemis with Python, accessibility, security; Tap In with Python, JavaScript, hardware; honeypot with Python, AWS, security; Chromebooks with hardware, C++; Hey Sam with JavaScript; Vertigo with Unity · C#."></picture></a><a href="https://github.com/dribeiro0/honeypot"><picture><source media="(max-width: 600px)" srcset="assets/07-honeypot-m.svg"><img src="assets/07-honeypot.svg" width="100%" align="top" alt="Honeypot: do attackers treat an exposed AI server differently from SSH? 7,878 SSH connections and 4,819 AI requests as of November 19, 2026."></picture></a><a href="https://github.com/dribeiro0/chromebook-enrollment"><picture><source media="(max-width: 600px)" srcset="assets/08-chromebooks-m.svg"><img src="assets/08-chromebooks.svg" width="100%" align="top" alt="Chromebook enrollment. 300+ devices in two days, about 70% less time per device."></picture></a><a href="https://github.com/dribeiro0/H4I-HeySam-Buildathon"><picture><source media="(max-width: 600px)" srcset="assets/09-hey-sam-m.svg"><img src="assets/09-hey-sam.svg" width="100%" align="top" alt="Hey Sam dashboard. A concept that ties ad spend to volunteer capacity."></picture></a><a href="https://github.com/dribeiro0/pi-game"><picture><source media="(max-width: 600px)" srcset="assets/10-vertigo-m.svg"><img src="assets/10-vertigo.svg" width="100%" align="top" alt="Vertigo. A multiplayer tag game with grappling movement."></picture></a><a href="https://github.com/dribeiro0/certifications"><picture><source media="(max-width: 600px)" srcset="assets/11-toolbox-m.svg"><img src="assets/11-toolbox.svg" width="100%" align="top" alt="Toolbox: Python, JavaScript, C++, C#, FastAPI, PyTorch, PostgreSQL, Docker, AWS, Linux, Arduino, Unity. Certifications: CompTIA Security+ and ITF+, Google Cybersecurity, ITS Cybersecurity, Networking, Device Configuration and Management, CCNA Introduction to Networks."></picture></a><a href="mailto:ribeiro8@bu.edu"><picture><source media="(max-width: 600px)" srcset="assets/12-now-m.svg"><img src="assets/12-now.svg" width="100%" align="top" alt="Now: working through the CCNA, analyzing the honeypot data, looking for a Summer 2027 internship."></picture></a></p>
-
+<h1 align="center">David Ribeiro</h1>
+<p align="center">Computer Science at <img src="https://img.shields.io/static/v1?label=&amp;message=Boston+University&amp;color=CC0000&amp;style=flat-square" height="22" align="top" alt="Boston University"> · systems, networks, security</p>
 <p align="center">
-<a href="https://devpost.com/ribeiro8">Devpost</a> ·
-<a href="https://www.credly.com/users/david-ribeiro1">Credly</a> ·
-<a href="mailto:ribeiro8@bu.edu">Email</a> ·
-<a href="https://www.hound-around.tech">Hound Around live</a> ·
-<a href="https://flashban.vercel.app">FlashBan live</a> ·
-<a href="https://heyartemis.boston">Artemis live</a> ·
-<a href="https://tapin.boston">Tap In live</a>
+<a href="https://devpost.com/ribeiro8"><img src="https://img.shields.io/badge/Devpost-21262d?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost"></a>
+<a href="https://www.credly.com/users/david-ribeiro1"><img src="https://img.shields.io/badge/Credly-21262d?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"></a>
+<a href="mailto:ribeiro8@bu.edu"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
 
-<details>
-<summary>Plain text version</summary>
+I learned by taking things apart, fixing them, and working out why they broke. That's still how I build. I want to know how the pieces connect and where they fail.
 
-- [David Ribeiro. Computer Science at Boston University, class of 2030. Systems, networks and security. 4 hackathons, 4 wins. Seeking Summer 2027 IT and security internships.](mailto:ribeiro8@bu.edu)
-- [Hound Around. Photograph a hallway, find where you are, get routed to your room. Won: DS+X · BU Libraries prize. My part: ML and data.](https://github.com/Hound-Around/Hound-Around)
-- [FlashBan. A Chrome extension that makes flashing content safe. Won: Hackcessability · Accessibility in Technology. My part: detector and test harness.](https://github.com/dribeiro0/FlashBan)
-- [Artemis. Voice-first coding for blind developers. Won: HackUMass XIV · Best Accessibility Hack. My part: agent loop and security gate.](https://github.com/BU-Hackathonz/Artemis)
-- [Tap In. NFC badges that connect the people in a room. Won: BostonHacks · MLH Best Use of Tiger Data. My part: team lead, server and data.](https://github.com/BU-Hackathonz/TapIn)
-- [Graph of my projects and the skills they share: Hound Around with ML, Python, JavaScript, accessibility; FlashBan with JavaScript, accessibility, security; Artemis with Python, accessibility, security; Tap In with Python, JavaScript, hardware; honeypot with Python, AWS, security; Chromebooks with hardware, C++; Hey Sam with JavaScript; Vertigo with Unity · C#.](https://github.com/dribeiro0?tab=repositories)
-- [Honeypot: do attackers treat an exposed AI server differently from SSH? 7,878 SSH connections and 4,819 AI requests as of November 19, 2026.](https://github.com/dribeiro0/honeypot)
-- [Chromebook enrollment. 300+ devices in two days, about 70% less time per device.](https://github.com/dribeiro0/chromebook-enrollment)
-- [Hey Sam dashboard. A concept that ties ad spend to volunteer capacity.](https://github.com/dribeiro0/H4I-HeySam-Buildathon)
-- [Vertigo. A multiplayer tag game with grappling movement.](https://github.com/dribeiro0/pi-game)
-- [Toolbox: Python, JavaScript, C++, C#, FastAPI, PyTorch, PostgreSQL, Docker, AWS, Linux, Arduino, Unity. Certifications: CompTIA Security+ and ITF+, Google Cybersecurity, ITS Cybersecurity, Networking, Device Configuration and Management, CCNA Introduction to Networks.](https://github.com/dribeiro0/certifications)
-- [Now: working through the CCNA, analyzing the honeypot data, looking for a Summer 2027 internship.](mailto:ribeiro8@bu.edu)
+## Graph view
 
-</details>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/graph-light-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/graph-dark-still.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-light.svg"><img src="assets/graph-dark.svg" width="100%" alt="Graph connecting my eight projects to the skills they share"></picture>
+
+## Honeypot
+
+Do attackers treat an exposed AI server differently from SSH? I run a [fake Ollama API next to an SSH honeypot](https://github.com/dribeiro0/honeypot) to find out.
+
+<a href="https://github.com/dribeiro0/honeypot"><picture><source media="(prefers-color-scheme: light)" srcset="assets/honeypot-light.svg"><img src="assets/honeypot-dark.svg" width="100%" alt="Bar chart of honeypot totals as of November 19, 2026: 7,878 SSH connections and 4,819 AI requests"></picture></a>
+
+## Four hackathons, four wins
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Hound-Around/Hound-Around"><picture><source media="(prefers-color-scheme: light)" srcset="assets/route-light.svg"><img src="assets/route-dark.svg" width="100%" alt="Hound Around"></picture></a>
+<h3><a href="https://github.com/Hound-Around/Hound-Around">Hound Around</a></h3>
+<img src="https://img.shields.io/static/v1?label=DS%2BX+2026&amp;message=Best+Use+of+BU+Libraries+Resources&amp;color=2d6a3e&amp;labelColor=30363d&amp;style=flat-square" alt="DS+X 2026: Best Use of BU Libraries Resources">
+<p>Photograph a hallway and get<br>routed to your room.</p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,react,pytorch,py&perline=12&theme=light"><img src="https://skillicons.dev/icons?i=fastapi,react,pytorch,py&perline=12" height="36" alt="FastAPI, React, PyTorch, Python"></picture></p>
+<p><sub>My part: ML and data</sub></p>
+<p><a href="https://www.hound-around.tech"><img src="https://img.shields.io/static/v1?label=&amp;message=Live&amp;color=30363d&amp;style=flat-square&amp;logo=googlechrome&amp;logoColor=white" height="26" alt="Live"></a> <a href="https://github.com/Hound-Around/Hound-Around"><img src="https://img.shields.io/static/v1?label=&amp;message=Code&amp;color=30363d&amp;style=flat-square&amp;logo=github&amp;logoColor=white" height="26" alt="Code"></a> <a href="https://devpost.com/software/hound-around"><img src="https://img.shields.io/static/v1?label=&amp;message=Devpost&amp;color=30363d&amp;style=flat-square&amp;logo=devpost&amp;logoColor=white" height="26" alt="Devpost"></a></p>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/dribeiro0/FlashBan"><picture><source media="(prefers-color-scheme: light)" srcset="assets/flash-light.svg"><img src="assets/flash-dark.svg" width="100%" alt="FlashBan"></picture></a>
+<h3><a href="https://github.com/dribeiro0/FlashBan">FlashBan</a></h3>
+<img src="https://img.shields.io/static/v1?label=Hackcessability&amp;message=Accessibility+in+Technology&amp;color=2d6a3e&amp;labelColor=30363d&amp;style=flat-square" alt="Hackcessability: Accessibility in Technology">
+<p>A Chrome extension that makes<br>flashing content safe.</p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,html,css,nodejs&perline=12&theme=light"><img src="https://skillicons.dev/icons?i=js,html,css,nodejs&perline=12" height="36" alt="JavaScript, HTML, CSS, Node.js"></picture></p>
+<p><sub>My part: detector and test harness</sub></p>
+<p><a href="https://flashban.vercel.app"><img src="https://img.shields.io/static/v1?label=&amp;message=Live&amp;color=30363d&amp;style=flat-square&amp;logo=googlechrome&amp;logoColor=white" height="26" alt="Live"></a> <a href="https://github.com/dribeiro0/FlashBan"><img src="https://img.shields.io/static/v1?label=&amp;message=Code&amp;color=30363d&amp;style=flat-square&amp;logo=github&amp;logoColor=white" height="26" alt="Code"></a> <a href="https://devpost.com/software/flashban"><img src="https://img.shields.io/static/v1?label=&amp;message=Devpost&amp;color=30363d&amp;style=flat-square&amp;logo=devpost&amp;logoColor=white" height="26" alt="Devpost"></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/BU-Hackathonz/Artemis"><picture><source media="(prefers-color-scheme: light)" srcset="assets/voice-light.svg"><img src="assets/voice-dark.svg" width="100%" alt="Artemis"></picture></a>
+<h3><a href="https://github.com/BU-Hackathonz/Artemis">Artemis</a></h3>
+<img src="https://img.shields.io/static/v1?label=HackUMass+XIV&amp;message=Best+Accessibility+Hack&amp;color=2d6a3e&amp;labelColor=30363d&amp;style=flat-square" alt="HackUMass XIV: Best Accessibility Hack">
+<p>Voice-first coding for<br>blind developers.</p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,ts,ubuntu,py&perline=12&theme=light"><img src="https://skillicons.dev/icons?i=fastapi,ts,ubuntu,py&perline=12" height="36" alt="FastAPI, TypeScript, Ubuntu, Python"></picture></p>
+<p><sub>My part: agent loop and security gate</sub></p>
+<p><a href="https://heyartemis.boston"><img src="https://img.shields.io/static/v1?label=&amp;message=Live&amp;color=30363d&amp;style=flat-square&amp;logo=googlechrome&amp;logoColor=white" height="26" alt="Live"></a> <a href="https://github.com/BU-Hackathonz/Artemis"><img src="https://img.shields.io/static/v1?label=&amp;message=Code&amp;color=30363d&amp;style=flat-square&amp;logo=github&amp;logoColor=white" height="26" alt="Code"></a> <a href="https://devpost.com/software/artemis-o149cr"><img src="https://img.shields.io/static/v1?label=&amp;message=Devpost&amp;color=30363d&amp;style=flat-square&amp;logo=devpost&amp;logoColor=white" height="26" alt="Devpost"></a></p>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/BU-Hackathonz/TapIn"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tap-light.svg"><img src="assets/tap-dark.svg" width="100%" alt="Tap In"></picture></a>
+<h3><a href="https://github.com/BU-Hackathonz/TapIn">Tap In</a></h3>
+<img src="https://img.shields.io/static/v1?label=BostonHacks+2026&amp;message=MLH+Best+Use+of+Tiger+Data&amp;color=2d6a3e&amp;labelColor=30363d&amp;style=flat-square" alt="BostonHacks 2026: MLH Best Use of Tiger Data">
+<p>NFC badges that connect<br>the people in a room.</p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,arduino,py,postgres&perline=12&theme=light"><img src="https://skillicons.dev/icons?i=fastapi,arduino,py,postgres&perline=12" height="36" alt="FastAPI, Arduino, Python, PostgreSQL"></picture></p>
+<p><sub>My part: team lead, server and data</sub></p>
+<p><a href="https://tapin.boston"><img src="https://img.shields.io/static/v1?label=&amp;message=Live&amp;color=30363d&amp;style=flat-square&amp;logo=googlechrome&amp;logoColor=white" height="26" alt="Live"></a> <a href="https://github.com/BU-Hackathonz/TapIn"><img src="https://img.shields.io/static/v1?label=&amp;message=Code&amp;color=30363d&amp;style=flat-square&amp;logo=github&amp;logoColor=white" height="26" alt="Code"></a> <a href="https://devpost.com/software/tap-in-9joikg"><img src="https://img.shields.io/static/v1?label=&amp;message=Devpost&amp;color=30363d&amp;style=flat-square&amp;logo=devpost&amp;logoColor=white" height="26" alt="Devpost"></a></p>
+</td>
+</tr>
+</table>
+
+## More builds
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/dribeiro0/chromebook-enrollment"><picture><source media="(prefers-color-scheme: light)" srcset="assets/keys-light.svg"><img src="assets/keys-dark.svg" width="100%" alt="Chromebook enrollment"></picture></a>
+<h4><a href="https://github.com/dribeiro0/chromebook-enrollment">Chromebook enrollment</a></h4>
+<p><sub>300+ devices in two days,<br>about 70% less time each.</sub></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=arduino,cpp&perline=12&theme=light"><img src="https://skillicons.dev/icons?i=arduino,cpp&perline=12" height="32" alt="Arduino, C++"></picture></p>
+<p><a href="https://github.com/dribeiro0/chromebook-enrollment"><img src="https://img.shields.io/static/v1?label=&amp;message=Code&amp;color=30363d&amp;style=flat-square&amp;logo=github&amp;logoColor=white" height="26" alt="Code"></a></p>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/dribeiro0/H4I-HeySam-Buildathon"><picture><source media="(prefers-color-scheme: light)" srcset="assets/capacity-light.svg"><img src="assets/capacity-dark.svg" width="100%" alt="Hey Sam dashboard"></picture></a>
+<h4><a href="https://github.com/dribeiro0/H4I-HeySam-Buildathon">Hey Sam dashboard</a></h4>
+<p><sub>A concept tying ad spend<br>to volunteer capacity.</sub></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,html&perline=12&theme=light"><img src="https://skillicons.dev/icons?i=js,html&perline=12" height="32" alt="JavaScript, HTML"></picture></p>
+<p><a href="https://github.com/dribeiro0/H4I-HeySam-Buildathon"><img src="https://img.shields.io/static/v1?label=&amp;message=Code&amp;color=30363d&amp;style=flat-square&amp;logo=github&amp;logoColor=white" height="26" alt="Code"></a></p>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/dribeiro0/pi-game"><picture><source media="(prefers-color-scheme: light)" srcset="assets/grapple-light.svg"><img src="assets/grapple-dark.svg" width="100%" alt="Vertigo"></picture></a>
+<h4><a href="https://github.com/dribeiro0/pi-game">Vertigo</a></h4>
+<p><sub>A multiplayer tag game<br>with grappling movement.</sub></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs,unity&perline=12&theme=light"><img src="https://skillicons.dev/icons?i=cs,unity&perline=12" height="32" alt="C#, Unity"></picture></p>
+<p><a href="https://github.com/dribeiro0/pi-game"><img src="https://img.shields.io/static/v1?label=&amp;message=Code&amp;color=30363d&amp;style=flat-square&amp;logo=github&amp;logoColor=white" height="26" alt="Code"></a></p>
+</td>
+</tr>
+</table>
+
+## Toolbox
+
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,fastapi,arduino,docker,cpp,cs,pytorch,aws,linux,py,postgres,unity&perline=6&theme=light"><img src="https://skillicons.dev/icons?i=js,fastapi,arduino,docker,cpp,cs,pytorch,aws,linux,py,postgres,unity&perline=6"  alt="JavaScript, FastAPI, Arduino, Docker, C++, C#, PyTorch, AWS, Linux, Python, PostgreSQL, Unity"></picture></p>
+
+## Certifications
+
+<p align="center">
+<a href="https://github.com/dribeiro0/certifications/blob/HEAD/cybersecurity/security%2B.pdf"><img src="https://img.shields.io/static/v1?label=CompTIA&amp;message=Security%2B&amp;color=2d6a3e&amp;labelColor=30363d&amp;style=for-the-badge&amp;logo=comptia&amp;logoColor=white" height="28" alt="CompTIA Security+"></a> <a href="https://github.com/dribeiro0/certifications/blob/HEAD/it-fundamentals/itf%2B.pdf"><img src="https://img.shields.io/static/v1?label=CompTIA&amp;message=ITF%2B&amp;color=2d6a3e&amp;labelColor=30363d&amp;style=for-the-badge&amp;logo=comptia&amp;logoColor=white" height="28" alt="CompTIA ITF+"></a><br>
+<a href="https://github.com/dribeiro0/certifications/blob/HEAD/cybersecurity/google-cybersecurity.pdf"><img src="https://img.shields.io/static/v1?label=Google&amp;message=Cybersecurity&amp;color=2d6a3e&amp;labelColor=30363d&amp;style=for-the-badge&amp;logo=google&amp;logoColor=white" height="28" alt="Google Cybersecurity"></a> <a href="https://github.com/dribeiro0/certifications/blob/HEAD/networking/cisco-ccna-itn.pdf"><img src="https://img.shields.io/static/v1?label=Cisco&amp;message=CCNA%3A+Intro+to+Networks&amp;color=2d6a3e&amp;labelColor=30363d&amp;style=for-the-badge&amp;logo=cisco&amp;logoColor=white" height="28" alt="Cisco CCNA: Intro to Networks"></a><br>
+<a href="https://github.com/dribeiro0/certifications/blob/HEAD/cybersecurity/its-cybersecurity.pdf"><img src="https://img.shields.io/static/v1?label=Certiport&amp;message=ITS+Cybersecurity&amp;color=2d6a3e&amp;labelColor=30363d&amp;style=for-the-badge" height="28" alt="Certiport ITS Cybersecurity"></a> <a href="https://github.com/dribeiro0/certifications/blob/HEAD/networking/its-networking.pdf"><img src="https://img.shields.io/static/v1?label=Certiport&amp;message=ITS+Networking&amp;color=2d6a3e&amp;labelColor=30363d&amp;style=for-the-badge" height="28" alt="Certiport ITS Networking"></a><br>
+<a href="https://github.com/dribeiro0/certifications/blob/HEAD/it-fundamentals/its-device-configuration-and-management.pdf"><img src="https://img.shields.io/static/v1?label=Certiport&amp;message=ITS+Device+Configuration+%26+Management&amp;color=2d6a3e&amp;labelColor=30363d&amp;style=for-the-badge" height="28" alt="Certiport ITS Device Configuration & Management"></a>
+</p>
+<p align="center"><a href="https://www.credly.com/users/david-ribeiro1">Verify on Credly</a></p>
+
+## Now
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/dribeiro0/certifications"><picture><source media="(prefers-color-scheme: light)" srcset="assets/net-light.svg"><img src="assets/net-dark.svg" width="100%" alt="Cisco CCNA"></picture></a>
+<p><sub>Studying</sub></p>
+<h4>Cisco CCNA</h4>
+<p><sub>Intro to Networks done,<br>SRWE and ENSA next.</sub></p>
+<p><a href="https://github.com/dribeiro0/certifications"><img src="https://img.shields.io/static/v1?label=&amp;message=Progress&amp;color=30363d&amp;style=flat-square&amp;logo=cisco&amp;logoColor=white" height="26" alt="Progress"></a></p>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/dribeiro0/honeypot"><picture><source media="(prefers-color-scheme: light)" srcset="assets/logs-light.svg"><img src="assets/logs-dark.svg" width="100%" alt="Honeypot data"></picture></a>
+<p><sub>Analyzing</sub></p>
+<h4>Honeypot data</h4>
+<p><sub>Reading what attackers<br>try against it.</sub></p>
+<p><a href="https://github.com/dribeiro0/honeypot"><img src="https://img.shields.io/static/v1?label=&amp;message=Code&amp;color=30363d&amp;style=flat-square&amp;logo=github&amp;logoColor=white" height="26" alt="Code"></a></p>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="mailto:ribeiro8@bu.edu"><picture><source media="(prefers-color-scheme: light)" srcset="assets/target-light.svg"><img src="assets/target-dark.svg" width="100%" alt="Summer 2027"></picture></a>
+<p><sub>Looking for</sub></p>
+<h4>Summer 2027</h4>
+<p><sub>A SWE, IT or security<br>internship.</sub></p>
+<p><a href="mailto:ribeiro8@bu.edu"><img src="https://img.shields.io/static/v1?label=&amp;message=Email&amp;color=30363d&amp;style=flat-square&amp;logo=maildotru&amp;logoColor=white" height="26" alt="Email"></a></p>
+</td>
+</tr>
+</table>
