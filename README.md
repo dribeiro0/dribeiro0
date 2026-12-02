@@ -23,13 +23,13 @@ Do attackers treat an exposed AI server differently from SSH? I run a [fake Olla
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Hound-Around/Hound-Around"><picture><source media="(prefers-color-scheme: light)" srcset="assets/route-light.svg"><img src="assets/route-dark.svg" width="100%" alt="Hound Around"></picture></a>
-<h3><a href="https://github.com/Hound-Around/Hound-Around">Hound Around</a></h3>
+<a href="https://github.com/BU-Hackathonz/hound-around"><picture><source media="(prefers-color-scheme: light)" srcset="assets/route-light.svg"><img src="assets/route-dark.svg" width="100%" alt="Hound Around"></picture></a>
+<h3><a href="https://github.com/BU-Hackathonz/hound-around">Hound Around</a></h3>
 <img src="https://img.shields.io/static/v1?label=DS%2BX+2026&amp;message=Best+Use+of+BU+Libraries+Resources&amp;color=2d6a3e&amp;labelColor=30363d&amp;style=flat-square" alt="DS+X 2026: Best Use of BU Libraries Resources">
 <p>Photograph a hallway and get<br>routed to your room.</p>
 <p><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,react,pytorch,py&perline=12&theme=light"><img src="https://skillicons.dev/icons?i=fastapi,react,pytorch,py&perline=12" height="36" alt="FastAPI, React, PyTorch, Python"></picture></p>
 <p><sub>My part: ML and data</sub></p>
-<p><a href="https://www.hound-around.tech"><img src="https://img.shields.io/static/v1?label=&amp;message=Live&amp;color=30363d&amp;style=flat-square&amp;logo=googlechrome&amp;logoColor=white" height="26" alt="Live"></a> <a href="https://github.com/Hound-Around/Hound-Around"><img src="https://img.shields.io/static/v1?label=&amp;message=Code&amp;color=30363d&amp;style=flat-square&amp;logo=github&amp;logoColor=white" height="26" alt="Code"></a> <a href="https://devpost.com/software/hound-around"><img src="https://img.shields.io/static/v1?label=&amp;message=Devpost&amp;color=30363d&amp;style=flat-square&amp;logo=devpost&amp;logoColor=white" height="26" alt="Devpost"></a></p>
+<p><a href="https://www.hound-around.tech"><img src="https://img.shields.io/static/v1?label=&amp;message=Live&amp;color=30363d&amp;style=flat-square&amp;logo=googlechrome&amp;logoColor=white" height="26" alt="Live"></a> <a href="https://github.com/BU-Hackathonz/hound-around"><img src="https://img.shields.io/static/v1?label=&amp;message=Code&amp;color=30363d&amp;style=flat-square&amp;logo=github&amp;logoColor=white" height="26" alt="Code"></a> <a href="https://devpost.com/software/hound-around"><img src="https://img.shields.io/static/v1?label=&amp;message=Devpost&amp;color=30363d&amp;style=flat-square&amp;logo=devpost&amp;logoColor=white" height="26" alt="Devpost"></a></p>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://github.com/dribeiro0/FlashBan"><picture><source media="(prefers-color-scheme: light)" srcset="assets/flash-light.svg"><img src="assets/flash-dark.svg" width="100%" alt="FlashBan"></picture></a>
